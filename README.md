@@ -12,6 +12,8 @@ Quais estados e categorias concentram as vendas? Como as avaliações variam ent
 
 ![Gráfico de barras. Notas 1 ou 2 em 9,3% das entregas avaliadas no prazo e em 62,4% das entregas avaliadas com atraso.](docs/atraso-e-avaliacoes.png)
 
+Cada barra usa o total de pedidos avaliados do seu próprio grupo. As notas 3 a 5 completam os 100% em cada grupo, com 37,6% nas entregas atrasadas e 90,7% nas entregas no prazo.
+
 ## Estrutura
 
 | Caminho | Conteúdo |
