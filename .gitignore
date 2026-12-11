@@ -1,10 +1,15 @@
+# A base fica em data/ e as instruções de download acompanham o projeto.
 /data/*
 !/data/README.md
+
+# Ambientes locais e arquivos gerados pelo Python e pelo Jupyter.
 /.venv/
 /.venv-cache/
 .ipynb_checkpoints/
 __pycache__/
 *.py[cod]
+
+# Configuração privada e metadados do sistema.
 .env
 .DS_Store
 Thumbs.db
