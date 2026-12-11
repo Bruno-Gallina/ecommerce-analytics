@@ -1,0 +1,10 @@
+/data/*
+!/data/README.md
+/.venv/
+/.venv-cache/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
+Thumbs.db
